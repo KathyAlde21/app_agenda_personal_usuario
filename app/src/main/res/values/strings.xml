@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Agenda Personal Usuario</string>
+
+    <!-- fragment_event_form -->
+    <string name="event_form_title">Titulo</string>
+    <string name="event_form_date">Fecha (YYYY-MM-DD)</string>
+    <string name="event_form_description">Descripción (opcional)</string>
+    <string name="event_form_save">Guardar</string>
+    <!-- fragment_event_list -->
+    <string name="event_list_btn">Nuevo evento</string>
+
+</resources>
